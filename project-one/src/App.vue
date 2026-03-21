@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { reactive, ref } from "vue";
 import AppData from "./assests/components/apps.json";
-import Navbar from "./assests/components/Navbar.vue";
+import Navbar from "./assests/components/NavBar.vue";
 import "./assests/css/styles.css"
 const apps = reactive(AppData.apps)
 const selectedAppId = ref<number | null>(null)
