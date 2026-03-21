@@ -1,0 +1,23 @@
+{
+    "apps":[
+        {
+            "id": 0, "app-name": "Instagram", "image-url": "./assets/images/instagram.png", "hasPadding": false
+        },
+        {
+            "id": 1, "app-name": "Snapchat", "image-url": "./assets/images/snapchat.png", "hasPadding": true
+        },
+        {
+            "id": 2, "app-name": "Tiktok", "image-url": "./assets/images/tiktok.png", "hasPadding": true
+        },
+        {
+            "id": 3, "app-name": "Facebook", "image-url": "./assets/images/facebook.png", "hasPadding": true
+        },
+        {
+            "id": 4, "app-name": "Youtube", "image-url": "./assets/images/youtube.png", "hasPadding": true
+        },
+        {
+            "id": 5, "app-name": "Pinterest", "image-url": "./assets/images/pinterest.png", "hasPadding": true
+        }
+
+    ]
+}

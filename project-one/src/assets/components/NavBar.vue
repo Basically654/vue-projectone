@@ -4,7 +4,7 @@
 <template>
     <div class="topnav">
         <a href="/home">
-            <img src="/images/icons8-account-96.png" alt="Account Image" width="36" height="36">
+            <img src="./assets/images/icons8-account-96.png" alt="Account Image" width="36" height="36">
         </a>
     </div>
 </template>
