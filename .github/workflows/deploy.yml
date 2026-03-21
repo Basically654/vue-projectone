@@ -36,9 +36,9 @@ jobs:
           node-version: lts/*
           cache: 'npm'
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --prefix /project-one
       - name: Build
-        run: npm run build
+        run: npm run build --prefix project-one
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
